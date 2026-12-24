@@ -27,7 +27,7 @@ async def lifespan(_app: FastAPI) -> AsyncGenerator[None, None]:
 
 app = FastAPI(
     title="To-Do List API",
-    version="0.1.0",
+    version="1.0.0",
     description="Small REST API for managing per-user tasks.",
     lifespan=lifespan,
     responses={
